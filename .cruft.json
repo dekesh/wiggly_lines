@@ -1,0 +1,34 @@
+{
+  "template": "https://github.com/JoseRZapata/data-science-project-template",
+  "commit": "67d81fae3cbbe42b3dc6b839398a9b3e4eec0ff2",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "wiggly_line",
+      "repo_name": "wiggly-line",
+      "github_username": "dekesh",
+      "author_name": "Dekel",
+      "author_email": "nopede@gmail.com",
+      "description": "A short description of the project.",
+      "compatible_python_versions": "3.12",
+      "mkdocs": true,
+      "codecov": true,
+      "license": "MIT License",
+      "_copy_without_render": [
+        ".code_quality/*",
+        ".vscode/*",
+        "config/*",
+        "data/*",
+        "src/*",
+        "tests/*",
+        ".editorconfig",
+        ".pre-commit-config.yaml",
+        "codecov.yaml",
+        "docs/*"
+      ],
+      "_template": "https://github.com/JoseRZapata/data-science-project-template",
+      "_commit": "67d81fae3cbbe42b3dc6b839398a9b3e4eec0ff2"
+    }
+  },
+  "directory": null
+}
