@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/JoseRZapata/data-science-project-template",
-  "commit": "67d81fae3cbbe42b3dc6b839398a9b3e4eec0ff2",
+  "commit": "ade129dfeff00ffdcefe7a45a35d051224ac6dbf",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -27,7 +27,7 @@
         "docs/*"
       ],
       "_template": "https://github.com/JoseRZapata/data-science-project-template",
-      "_commit": "67d81fae3cbbe42b3dc6b839398a9b3e4eec0ff2"
+      "_commit": "ade129dfeff00ffdcefe7a45a35d051224ac6dbf"
     }
   },
   "directory": null
